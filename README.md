@@ -10,9 +10,9 @@ The workflow it is built around: see a PR, check it out as a new worktree with o
 
 ## Video tour
 
-[![Watch the Grove video tour (3:04)](docs/media/grove-tour.png)](docs/media/grove-tour.mp4)
+https://github.com/user-attachments/assets/67d2f679-a330-4c1d-abc9-eec429e4da4c
 
-[Download the MP4](https://github.com/JamieFingalden/Grove/raw/refs/heads/main/docs/media/grove-tour.mp4) · Chinese interface and instructions · Optional English subtitles
+3:04 · Chinese interface and instructions · [Download the 1080p MP4 with optional English subtitles](https://github.com/JamieFingalden/Grove/raw/refs/heads/main/docs/media/grove-tour.mp4)
 
 Follow a review from checkout to merge, then return to your unfinished work. The tour uses sample data.
 

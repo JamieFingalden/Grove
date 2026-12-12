@@ -10,9 +10,9 @@ Grove 是一个原生 macOS 应用，把 git 工作树（worktree）和代码评
 
 ## 使用演示
 
-[![观看 Grove 使用演示（3 分 04 秒）](docs/media/grove-tour.zh-CN.png)](docs/media/grove-tour.mp4)
+https://github.com/user-attachments/assets/67d2f679-a330-4c1d-abc9-eec429e4da4c
 
-[下载 MP4](https://github.com/JamieFingalden/Grove/raw/refs/heads/main/docs/media/grove-tour.mp4) · 中文界面和讲解文字 · 可选英文字幕
+3 分 04 秒 · 中文界面和讲解文字 · [下载 1080p 原版 MP4（含可选英文字幕）](https://github.com/JamieFingalden/Grove/raw/refs/heads/main/docs/media/grove-tour.mp4)
 
 功能写到一半，来了一个 PR。用示例项目看看怎样独立检出、评审和合并，再切回原来的工作树继续写。
 
