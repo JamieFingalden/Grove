@@ -8,6 +8,23 @@ Grove 是一个原生 macOS 应用，把 git 工作树（worktree）和代码评
 
 它围绕的工作流是：看到一个 PR，一键检出成新工作树，不打断手头的活就能review 或者修，合并之后连工作树带分支一起删掉。
 
+## 使用演示
+
+[![观看 Grove 使用演示（3 分 04 秒）](docs/media/grove-tour.zh-CN.png)](docs/media/grove-tour.mp4)
+
+[下载 MP4](https://github.com/JamieFingalden/Grove/raw/refs/heads/main/docs/media/grove-tour.mp4) · 中文界面和讲解文字 · 可选英文字幕
+
+功能写到一半，来了一个 PR。用示例项目看看怎样独立检出、评审和合并，再切回原来的工作树继续写。
+
+| 时间 | 演示内容 |
+| --- | --- |
+| 00:08 | 打开仓库、新建工作树、通过 SSH 连接远程服务器 |
+| 00:32 | 在 Workspace 找到 PR 或 MR，检出到独立目录 |
+| 01:04 | 逐行评论、核对 AI 审查意见、查看 CI 日志、合并和清理 |
+| 01:44 | 分行暂存、提交改动、筛选历史 |
+| 02:08 | 变基、解决冲突、推送、发起评审 |
+| 02:40 | 创建版本标签、在 Daily 回顾当天的工作 |
+
 ## 快速开始
 
 从 [Releases](https://github.com/JamieFingalden/Grove/releases) 下载 DMG，或通过项目自有的 Homebrew tap 安装：

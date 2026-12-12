@@ -8,6 +8,23 @@ Worktrees let you keep several branches checked out at once, in separate directo
 
 The workflow it is built around: see a PR, check it out as a new worktree with one click, review or fix it without touching what you were doing, then delete the worktree and its branch when it merges.
 
+## Video tour
+
+[![Watch the Grove video tour (3:04)](docs/media/grove-tour.png)](docs/media/grove-tour.mp4)
+
+[Download the MP4](https://github.com/JamieFingalden/Grove/raw/refs/heads/main/docs/media/grove-tour.mp4) · Chinese interface and instructions · Optional English subtitles
+
+Follow a review from checkout to merge, then return to your unfinished work. The tour uses sample data.
+
+| Time | What you'll see |
+| --- | --- |
+| 00:08 | Open a repository, create a worktree and connect over SSH |
+| 00:32 | Find a PR or MR in Workspace and check it out separately |
+| 01:04 | Comment on a diff, review AI findings, check CI logs, merge and clean up |
+| 01:44 | Stage individual lines, commit and search history |
+| 02:08 | Rebase, resolve conflicts, push and open a review request |
+| 02:40 | Tag a release and check your activity in Daily |
+
 ## Getting Started
 
 Download a DMG from [Releases](https://github.com/JamieFingalden/Grove/releases), or install through the project's Homebrew tap:
